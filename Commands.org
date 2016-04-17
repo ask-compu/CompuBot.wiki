@@ -30,3 +30,15 @@ These are the commands that CompuBot recognizes and what they do.
 |Ping|info.py|ping|.ping||.ping|Will give a "Pong!" if everything is working correctly|No|
 |Quit|admin.py|quit|.quit||.quit bye|Makes the bot disconnect from the server and stop|Yes|
 |Random Number|info.py|randnum|.rand, .random||.rand 1, 10|Picks a random number within a given range|No|
+|Reload Config|reload.py|c_reload||CompuBot(:\vert,) creload|CompuBot: creload admins|Reloads a given configuration option|Yes|
+|Reload Module|reload.py|f_reload||CompuBot(:\vert,) reload|CompuBot: reload episode|Reloads a given module|Yes|
+|Search Bing|search.py|bing|.bing||.bing bluh|Searches Bing|No|
+|Search Derpibooru|rule34.py|derpibooru|.derpi, .db, .derpibooru||.derpi princess luna|Searches Derpibooru|No|
+|Search Dictionary|search.py|dictionary|.d, .def, .define|Compubot(:\vert,) define|.d duck|Gives definitions for words|No|
+|Search DuckDuckGo|search.py|duck|.ddg, .duck||.ddg bluh|Searches DuckDuckGo|No|
+|Search e621|rule34.py|e621|.e621||.e621 princess_luna_(mlp)|Searches e621|No|
+|Search Google|search.py|g|.g||.g bluh|Searches Google|No|
+|Search rule34|rule34.py|rule34|.r34, .rule34||.r34 fluttershy|Searches rule34|No|
+|Search TwentyPercentCooler|rule34.py|tpc|.tpc, .twentypercentcooler, .ponies||.tpc princess_luna|Searches TwentyPercentCooler|No|
+|Search Urban Dictionary|search.py|urban_dictionary|.ud, .urban, .urbandictionary||.ud FTFY|Searches Urban Dictionary for definitions|No|
+|Search Wikipedia|search.py|wikipedia|.wi, .wikipedia||.wi aircraft|Searches Wikipedia|No|
