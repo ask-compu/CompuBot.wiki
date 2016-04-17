@@ -1,1 +1,0 @@
-These are the commands that CompuBot recognizes and what they do.
