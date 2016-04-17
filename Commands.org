@@ -1,4 +1,4 @@
-These are the commands that CompuBot recognizes and what they do.
+*** These are the commands that CompuBot recognizes and what they do.
 
 |Command Name|Module|Function Name|Commands|Rule|Typical Usage|Description|Admin Only?|
 |------------+------+-------------+---------+---+-------------+-----------+-----------|
@@ -42,3 +42,14 @@ These are the commands that CompuBot recognizes and what they do.
 |Search TwentyPercentCooler|rule34.py|tpc|.tpc, .twentypercentcooler, .ponies||.tpc princess_luna|Searches TwentyPercentCooler|No|
 |Search Urban Dictionary|search.py|urban_dictionary|.ud, .urban, .urbandictionary||.ud FTFY|Searches Urban Dictionary for definitions|No|
 |Search Wikipedia|search.py|wikipedia|.wi, .wikipedia||.wi aircraft|Searches Wikipedia|No|
+|Seen|seen.py|seen|.seen||.seen Compu|Tells when a nick was last seen|No|
+|Set Config|admin.py|config_set|.config_set, .c_set||.c_set nsfw [#nsfw]|Sets configuration options while the bot is running, better to set the config manually and use creload|Yes|
+|Stats|info.py|stats|.stats||.stats|Gives stats about bot usage|No|
+|Time|clock.py|f_time|.t||.t EST|Gives the time in a certain time zone|No|
+|Tock|clock.py|tock|.tock||.tock|Shows the time from the USNO's atomic clock|No|
+|Unabbreviate|search.py|unabbreviate|.uab, .uabbr, .unabbreviate||.uab BMI|Gives the full words for abbreviations|No|
+|Weather Alerts|search.py|alerts|.wa, .alert, .alerts||.wa Reno, NV|Gives any weather alerts for a location|No|
+|Weather Conditions|search.py|weather|.w, .weather||.w Reno, NV|Gives the current weather conditions for a location|No|
+|Weather Forecast|search.py|forecast|.wf, .forecast||.wf Reno, NV|Gives the weather forecast for a location|No|
+|Web Search|search.py|search|.search||.search bluh|Searches Duck Duck Go, Google, and Bing all at once|No|
+|Yi|clock.py|yi|.yi||.yi|Shows whether it is currently yi or not|No|
