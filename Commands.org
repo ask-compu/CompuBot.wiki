@@ -1,6 +1,6 @@
 *** These are the commands that CompuBot recognizes and what they do.
 
-[[Home]] [[http://compubot.compu.ml/commands.html][A Better Version of This List]]
+[[Home]] - [[http://compubot.compu.ml/commands.html][A Better Version of This List]]
 
 |Command Name|Module|Function Name|Commands|Rule|Typical Usage|Description|Admin Only?|
 |------------+------+-------------+---------+---+-------------+-----------+-----------|
