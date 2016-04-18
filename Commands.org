@@ -1,5 +1,7 @@
 *** These are the commands that CompuBot recognizes and what they do.
 
+[[Home]]
+
 |Command Name|Module|Function Name|Commands|Rule|Typical Usage|Description|Admin Only?|
 |------------+------+-------------+---------+---+-------------+-----------+-----------|
 |Abbreviate|search.py|abbreviate|.ab, .abbr, .abbreviate||.abbr retinoic acid receptor alpha|Gives the abbreviation for full words|No|
